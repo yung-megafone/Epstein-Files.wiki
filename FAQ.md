@@ -1,5 +1,3 @@
-# FAQ
-
 ## Are these all the files?
 
 Short answer: **No.**
